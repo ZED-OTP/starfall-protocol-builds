@@ -2,7 +2,7 @@
 
 A 2D survivors-like roguelite with loot-driven buildcrafting, for Windows and macOS. Move and dash through an
 ever-growing swarm while your weapons fire on their own; every level-up and every decrypted item reshapes the build. Survive 15 minutes, beat the
-Conductor and extract with your Cipher Caches.
+boss and extract with your Cipher Caches. Play as the Bulwark or the Specter, in the Orbital Yard or the Cinder Foundry.
 
 This is an early playtest build. Feedback is very welcome.
 
@@ -28,14 +28,17 @@ Your save is stored in `%APPDATA%\Godot\app_userdata\Starfall Protocol\` (Window
 |---|---|---|
 | Move | WASD / arrow keys | Left stick |
 | Dash | Space | A |
-| Siege Dome (when charged) | E | Y |
+| Ultimate: Siege Dome or Last Rite Volley (when charged) | E | Y |
 | Pick a level-up card | 1 / 2 / 3 or click | D-pad + A |
 | Reroll / Banish / Skip | Q / B / Tab | X / Y / LB |
 | Pause, settings | Esc | Back |
 | Return to the hub (run end) | R | Start |
 | Lock an item (hub) | L | Y |
 
-Weapons, grenade and melee fire automatically.
+Pick your class beside Deploy in the hub, and your destination on the Deploy screen. Dash, Ultimate and Move can be
+rebound in Settings.
+
+Weapons, grenade and melee fire automatically. See [CHANGELOG.md](CHANGELOG.md) for what changed in each build.
 
 ## Reporting a bug or crash
 
@@ -64,5 +67,5 @@ and whether you wanted another run.
 
 ## Credits
 
-Made with [Godot Engine](https://godotengine.org) 4.7 (MIT, see `licenses/Godot-LICENSE.txt`). Font: Space Grotesk, SIL Open Font License 1.1
+Made with [Godot Engine](https://godotengine.org) 4.6 (MIT, see `licenses/Godot-LICENSE.txt`). Font: Space Grotesk, SIL Open Font License 1.1
 (see `licenses/`).
