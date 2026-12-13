@@ -2,6 +2,30 @@
 
 Playtest builds are published at [ZED-OTP/starfall-protocol-builds](https://github.com/ZED-OTP/starfall-protocol-builds/releases).
 
+## 0.2.1 (2026-12-13)
+
+Fixes and changes from the 0.2.0 playtest.
+
+### New
+- **Music that follows the fight.** A calm and an intense layer swap with how crowded things get, and the Conductor and the Forge-Mother each have their own boss track.
+- **Menu sounds.** Buttons tick on hover, confirm on press, Esc plays a back sound and Deploy plays a launch stinger.
+- **Dash and blink sounds** that you can hear over weapon fire.
+- **App icon** for the Windows exe and the Mac app.
+- **Borderless fullscreen by default.** Display settings have a Fullscreen switch, and F11 toggles it.
+
+### Changes
+- **Harder by default.** Standard had become a walk: the Orbital Yard has 50% more enemies, with 45% more health, hitting 40% harder and moving 8% faster. The Cinder Foundry, already the tougher one, gets about half that step. Every Threat tier is harder by the same amount.
+- **Swarm events you can't miss.** Rings are now two or three enemies deep, stampedes come in four or five lines, and surges bring far more enemies. Event enemies are tougher and wear a red ring.
+- **Weapon fusion is easier to find.** Get both weapons of a fusion to level 3 and the Fusion card shows up on your next level-up, every time. Weapon cards now say what they fuse with, and the missing half is offered more often.
+- **Magnet** pulls every shard on the map toward you in a stream instead of collecting them instantly.
+- **Bomb** is rarer, but now kills every regular enemy on screen and takes a quarter of the health of elites and bosses.
+- **Objective markers stand out.** An off-screen objective gets a pulsing pointer on the screen edge with its glyph and distance, and in view it carries a name tag.
+- **Directive screen reworked.** It has its own cards with the rule, when it applies and its cost, and two steps show where you are in the run. Active directives are listed beside the pause panel.
+
+### Bug fixes
+- Music no longer stops dead at loop points, when the boss arrives or at the end of a run.
+- Supply caches open like a slot machine again: reels stop one by one on each upgraded item. Press confirm to skip.
+
 ## 0.2.0 (2026-12-13)
 
 The biggest update so far: a second class, a second destination and a lot more to do in every run.

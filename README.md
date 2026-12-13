@@ -32,6 +32,7 @@ Your save is stored in `%APPDATA%\Godot\app_userdata\Starfall Protocol\` (Window
 | Pick a level-up card | 1 / 2 / 3 or click | D-pad + A |
 | Reroll / Banish / Skip | Q / B / Tab | X / Y / LB |
 | Pause, settings | Esc | Back |
+| Fullscreen on / off | F11 | (Settings → Display) |
 | Return to the hub (run end) | R | Start |
 | Lock an item (hub) | L | Y |
 
