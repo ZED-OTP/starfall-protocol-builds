@@ -1,6 +1,6 @@
 # Starfall Protocol (playtest builds)
 
-A 2D survivors-like roguelite with loot-driven buildcrafting, for Windows, macOS and Android. Move and dash through an
+A 2D survivors-like roguelite with loot-driven buildcrafting, for Windows, macOS, Linux and Android. Move and dash through an
 ever-growing swarm while your weapons fire on their own; every level-up and every decrypted item reshapes the build. Survive 15 minutes, beat the
 boss and extract with your Cipher Caches. Play as the Bulwark or the Specter, in the Orbital Yard, the Cinder Foundry or the Shattered Meridian.
 
@@ -19,6 +19,10 @@ and move `Starfall Protocol.app` to Applications. The app isn't registered with 
 2. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Starfall Protocol.
 3. Confirm with **Open** (and your password if asked). After that it opens normally.
 
+**Linux** (64-bit, x86; in builds after 0.3.2): download `StarfallProtocol-linux.zip`, unzip it and run
+`StarfallProtocol.x86_64`. If it does not start, make it executable first: `chmod +x StarfallProtocol.x86_64`.
+The build is tested by starting it on Ubuntu; other distributions should work but are untried.
+
 **Android** (64-bit phones and tablets): on the device, download `StarfallProtocol-android.apk` and open it.
 1. Android asks once to allow installs from your browser or file manager: tap **Settings**, allow it, and go back.
 2. Tap **Install**. If Play Protect says it doesn't recognise the developer, choose **Install anyway**.
@@ -26,8 +30,9 @@ and move `Starfall Protocol.app` to Applications. The app isn't registered with 
 
 The Android version is a first test build. It plays in landscape with touch controls, or with a controller.
 
-Your save is stored in `%APPDATA%\Godot\app_userdata\Starfall Protocol\` (Windows) or
-`~/Library/Application Support/Godot/app_userdata/Starfall Protocol/` (macOS).
+Your save is stored in `%APPDATA%\Godot\app_userdata\Starfall Protocol\` (Windows),
+`~/Library/Application Support/Godot/app_userdata/Starfall Protocol/` (macOS) or
+`~/.local/share/godot/app_userdata/Starfall Protocol/` (Linux).
 
 ## Controls
 
@@ -61,6 +66,12 @@ On macOS, in Finder choose **Go → Go to Folder…** and paste:
 
 ```
 ~/Library/Application Support/Godot/app_userdata/Starfall Protocol/logs
+```
+
+On Linux the folder is:
+
+```
+~/.local/share/godot/app_userdata/Starfall Protocol/logs
 ```
 
 On Android the log is inside the app's private storage, so for now describe what happened in the issue instead.
