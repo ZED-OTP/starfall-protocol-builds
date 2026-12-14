@@ -2,6 +2,19 @@
 
 Playtest builds are published at [ZED-OTP/starfall-protocol-builds](https://github.com/ZED-OTP/starfall-protocol-builds/releases).
 
+## 0.3.1 (2026-12-14)
+
+A fix for the touch controls from the first playtest on a phone.
+
+### New
+- Nothing new in this patch.
+
+### Changes
+- **The movement stick stays put.** It still appears where your thumb lands, but it no longer slides along when the thumb drags past its edge. The knob stops at the rim, and you keep moving at full speed in the direction of your thumb, however far it strays.
+
+### Bug fixes
+- The movement stick drifted across the screen during a run, which made small movements hard to control.
+
 ## 0.3.0 (2026-12-14)
 
 The first Android build. Starfall Protocol now runs on phones and tablets with touch controls, next to the Windows and macOS builds.
