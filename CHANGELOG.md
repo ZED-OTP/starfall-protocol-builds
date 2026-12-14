@@ -2,6 +2,21 @@
 
 Playtest builds are published at [ZED-OTP/starfall-protocol-builds](https://github.com/ZED-OTP/starfall-protocol-builds/releases).
 
+## 0.3.2 (2026-12-14)
+
+An art pass on the things you look at most: the gun icons, the two operatives and the smallest enemies.
+
+### New
+- **A walk cycle for both operatives.** Bulwark and Specter step while they move instead of sliding across the floor.
+
+### Changes
+- **All 26 weapon icons are redrawn.** They are shaded as solid objects instead of flat shapes, fill their frame, and each has one feature that sets it apart at a glance: the Revolver's drum, the LMG's box magazine and carry handle, the Hailstorm's drum. Ascended and fused weapons look like a bigger version of what they grew from.
+- **Bulwark and Specter are redrawn.** Bulwark is wider and squarer with heavy pauldrons. Specter is a slim hooded figure with a trailing scarf and no longer a blob.
+- **Ten enemies are redrawn** to be easier to tell apart when they are small, which matters most on a phone: Shardling, Lenskeeper, Chorister, Burster, Slagheap, Sapper, Spitter, Mote, Drifter and Fragment. The Spitter has an open glowing maw and a back plate so it no longer looks like a Burster.
+
+### Bug fixes
+- No bug fixes in this patch.
+
 ## 0.3.1 (2026-12-14)
 
 A fix for the touch controls from the first playtest on a phone.
