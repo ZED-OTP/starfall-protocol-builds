@@ -2,7 +2,7 @@
 
 A 2D survivors-like roguelite with loot-driven buildcrafting, for Windows and macOS. Move and dash through an
 ever-growing swarm while your weapons fire on their own; every level-up and every decrypted item reshapes the build. Survive 15 minutes, beat the
-boss and extract with your Cipher Caches. Play as the Bulwark or the Specter, in the Orbital Yard or the Cinder Foundry.
+boss and extract with your Cipher Caches. Play as the Bulwark or the Specter, in the Orbital Yard, the Cinder Foundry or the Shattered Meridian.
 
 This is an early playtest build. Feedback is very welcome.
 
