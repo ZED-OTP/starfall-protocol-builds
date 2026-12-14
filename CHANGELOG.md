@@ -2,6 +2,48 @@
 
 Playtest builds are published at [ZED-OTP/starfall-protocol-builds](https://github.com/ZED-OTP/starfall-protocol-builds/releases).
 
+## 0.2.2 (2026-12-14)
+
+A big content and feel update: a third destination with its own faction, new enemies and events, deeper builds, and a full pass on how weapons look, hit and sound.
+
+### New
+- **Shattered Meridian, a third destination**, home of the Unmoored. They play tricks with position: Drifters blink to your far side, Fragments circle and dive, Riftguards split when killed. The Surveyor is its mini-boss and the Cartographer its boss, who floods the arena, collapses the ground around you and folds across the map. It opens after your first extraction.
+- **Three more enemies.** Bursters (Cinder Foundry) run at you and blow up unless you kill them first. Slagheaps (Cinder Foundry) break into three Cinderlings. Sharpeyes (Orbital Yard) keep their distance and snipe along a red aiming line.
+- **Elite affixes.** From 2:30, a regular enemy can show up as a mini-elite with an outline and an icon: Molten leaves fire behind it, Charged discharges where it dies, Rimed slows you nearby. They have four times the health, pay five times the XP and can drop a pickup.
+- **Provocation spires.** A new shrine: hold it for a Rare Supply cache now, and more affixed enemies for the rest of the run.
+- **Formation events.** A wall that sweeps the arena with two gaps to find, a pincer from both sides, and passers that cross in single file and get away unless you shoot them down.
+- **Dash augments.** The dash has a slot for one of three: Ember Trail burns your dash path, Cryo Burst freezes where you land, Mine Drop leaves a mine where you started.
+- **Reaction mods** for two-element builds: Thermal Shock (Ember + Cryo), Conductive Frost (Volt + Cryo) and Arc Ignition (Ember + Volt).
+- **Tally mods** that pay for spreading a status: Pyre Tally, Frost Tally and Shatter Point.
+- **Capstones.** A third tier above ascensions and fusions: get two specific mods to level 3 and a capstone card appears, with a strong effect and a drawback.
+- **Weapon tags and set bonuses.** Every weapon is Ballistic, Energy, Explosive or Deployable. Two, three or four of a tag give those weapons a bonus, shown on the HUD.
+- **Overclocks.** The six common guns get a two-card choice at level 10 and again at 20 that changes how they behave, each at a cost.
+- **Firing loops for the SMG, Hailstorm, LMG and beams.** They hold one continuous sound while they fire instead of ticking many times a second, and the LMG rises in pitch as it spins up.
+- **Camera zoom** in Display settings: 100%, 125% or 150%.
+- **Kills leave something behind.** Enemies burst into debris in their own colour and leave a faint stain on the floor for a few seconds. Elites and bosses burst bigger, and so does anything killed by a hit far stronger than it needed.
+- **Guns flash and kick.** Every shot has a two-frame muzzle flash shaped by its weapon (a dot for pistols, a fan for shotguns and launchers, a spike for rifles and snipers, a ring for the Charge Projector), and the weapon in your hand kicks back with each shot.
+- **Shots push enemies back** a little: a lot for the Revolver and the snipers, barely at all for the SMG. Blasts push outwards. Elites, bosses and nests don't budge.
+- **Impact sparks** where a shot hits an enemy or dies on wreckage, and a larger amber star with its own sound on a crit, so crits read with damage numbers off.
+- **A beat of stillness** on elite and boss kills and on heavy hits to you. It follows Screen shake: at 0% it is off.
+- **A power-spike moment** on an ascension or fusion: time dips for a third of a second and a ring in the weapon's colour bursts from you.
+
+### Changes
+- **Every weapon has its own sprite in your hand** (22 new), and ascended and fused weapons look bigger and fancier than their base.
+- **Shots have a shape per weapon class**: streaks, pellets, slugs, tracers and arrows instead of one round dot.
+- **Red means danger.** Enemy shots, mines and enemy fire are all one magenta-red, so they never look like your own effects.
+- **Enemy warnings always draw on top.** Lunge lanes, ring spawn marks and boss beams can no longer be hidden under your own blasts and beams. Sapper mines show their blast ring while arming.
+- **Explosions have weight**: a white flash, the ring, fireballs that cool to smoke, and a scorch mark. Ember drifts up, Volt forks and jitters, Cryo shatters into shards.
+- **Beams and blades.** Beams flare at the muzzle and splash where they hit; the Sweep Blade leaves a crescent smear across its arc.
+- **Enemies feel alive**: they bob, squash when hit and face you. You stand on a faint ring so you are easier to find in a crowd.
+- **Shards** hop back before flying to you, and each one in a quick streak sounds a note higher.
+- **A breather after each peak.** Spawns ease off for a few seconds after a ring, a stampede or an elite kill.
+- **Cleaner sound in big fights.** Effects go through a compressor so stacked shots and blasts don't clip or bury the music, and repeated shots vary more in pitch.
+- **Crits, the Ricochet Knife and Last Rite Volley** have recorded sounds in place of placeholder beeps.
+
+### Bug fixes
+- Many sounds were close to silent: the Longbow, Launcher, mortars and beams when firing, hits on enemies, taking damage, mines, shard and health pickups, and some loot reveals. They now play at their intended level, and the SMG and Scattergun are louder.
+- Two element tags on one card (two-element fusions) no longer overlap.
+
 ## 0.2.1 (2026-12-13)
 
 Fixes and changes from the 0.2.0 playtest.
