@@ -2,6 +2,27 @@
 
 Playtest builds are published at [ZED-OTP/starfall-protocol-builds](https://github.com/ZED-OTP/starfall-protocol-builds/releases).
 
+## 0.3.0 (2026-12-14)
+
+The first Android build. Starfall Protocol now runs on phones and tablets with touch controls, next to the Windows and macOS builds.
+
+### New
+- **Android build.** `StarfallProtocol-android.apk` installs on 64-bit Android phones and tablets. It plays in landscape and fills the whole screen. This is a first test build: feedback on how it feels and runs on your phone is very welcome.
+- **Touch controls.** Put your left thumb anywhere on the left half of the screen and a stick appears under it. Dash and the ultimate are two large buttons under the right thumb, showing the same cooldown and charge as on PC, and a pause button sits beside the timer.
+- **Touch menus.** Every screen works by tapping: level-up cards, supply caches, the hub, settings. The run summary closes on a tap, the Archive list scrolls by dragging, and a tap on a weapon in the top left shows what it does. Hints name the gesture instead of a key.
+- **A phone layout for runs.** The world and the in-run HUD are drawn about a fifth larger on a phone, and health moves to the bottom centre so your thumbs never cover it.
+- **The Android back button** closes whatever is open, or pauses a run. Leaving the app pauses the run and saves.
+- **Performance readout** in Display settings on Android: shows the frame rate and how many enemies and shots are alive.
+- A controller connected to the phone works as on PC; the touch controls step aside while you use it.
+
+### Changes
+- Touch laptops get the same touch controls the moment you touch the screen, and the keyboard HUD returns on the next key press.
+- Phones draw at 60 frames per second even on faster screens, to keep heat and battery use down.
+- The game log is now written on every platform.
+
+### Bug fixes
+- None this time: this build is about the Android version.
+
 ## 0.2.2 (2026-12-14)
 
 A big content and feel update: a third destination with its own faction, new enemies and events, deeper builds, and a full pass on how weapons look, hit and sound.

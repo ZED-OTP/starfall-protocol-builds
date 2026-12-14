@@ -1,6 +1,6 @@
 # Starfall Protocol (playtest builds)
 
-A 2D survivors-like roguelite with loot-driven buildcrafting, for Windows and macOS. Move and dash through an
+A 2D survivors-like roguelite with loot-driven buildcrafting, for Windows, macOS and Android. Move and dash through an
 ever-growing swarm while your weapons fire on their own; every level-up and every decrypted item reshapes the build. Survive 15 minutes, beat the
 boss and extract with your Cipher Caches. Play as the Bulwark or the Specter, in the Orbital Yard, the Cinder Foundry or the Shattered Meridian.
 
@@ -19,22 +19,29 @@ and move `Starfall Protocol.app` to Applications. The app isn't registered with 
 2. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Starfall Protocol.
 3. Confirm with **Open** (and your password if asked). After that it opens normally.
 
+**Android** (64-bit phones and tablets): on the device, download `StarfallProtocol-android.apk` and open it.
+1. Android asks once to allow installs from your browser or file manager: tap **Settings**, allow it, and go back.
+2. Tap **Install**. If Play Protect says it doesn't recognise the developer, choose **Install anyway**.
+3. Later versions install over the old one and keep your save.
+
+The Android version is a first test build. It plays in landscape with touch controls, or with a controller.
+
 Your save is stored in `%APPDATA%\Godot\app_userdata\Starfall Protocol\` (Windows) or
 `~/Library/Application Support/Godot/app_userdata/Starfall Protocol/` (macOS).
 
 ## Controls
 
-| Action | Keyboard / mouse | Controller |
-|---|---|---|
-| Move | WASD / arrow keys | Left stick |
-| Dash | Space | A |
-| Ultimate: Siege Dome or Last Rite Volley (when charged) | E | Y |
-| Pick a level-up card | 1 / 2 / 3 or click | D-pad + A |
-| Reroll / Banish / Skip | Q / B / Tab | X / Y / LB |
-| Pause, settings | Esc | Back |
-| Fullscreen on / off | F11 | (Settings → Display) |
-| Return to the hub (run end) | R | Start |
-| Lock an item (hub) | L | Y |
+| Action | Keyboard / mouse | Controller | Touch |
+|---|---|---|---|
+| Move | WASD / arrow keys | Left stick | Drag anywhere on the left half |
+| Dash | Space | A | Dash button, bottom right |
+| Ultimate: Siege Dome or Last Rite Volley (when charged) | E | Y | Ultimate button, above dash |
+| Pick a level-up card | 1 / 2 / 3 or click | D-pad + A | Tap the card |
+| Reroll / Banish / Skip | Q / B / Tab | X / Y / LB | Tap the button |
+| Pause, settings | Esc | Back | Pause button beside the timer, or Android back |
+| Fullscreen on / off | F11 | (Settings → Display) | Always fullscreen |
+| Return to the hub (run end) | R | Start | Tap the summary |
+| Lock an item (hub) | L | Y | Tap the lock |
 
 Pick your class beside Deploy in the hub, and your destination on the Deploy screen. Dash, Ultimate and Move can be
 rebound in Settings.
@@ -55,6 +62,8 @@ On macOS, in Finder choose **Go → Go to Folder…** and paste:
 ```
 ~/Library/Application Support/Godot/app_userdata/Starfall Protocol/logs
 ```
+
+On Android the log is inside the app's private storage, so for now describe what happened in the issue instead.
 
 `godot.log` is the latest session, and the timestamped files are older ones (the 10 newest are kept). Attach the log of
 the session with the problem to an [issue](../../issues), with a line on what you were doing. The log holds the
